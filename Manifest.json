@@ -1,0 +1,20 @@
+{
+  "name": "DealBite — Real Rupee Food Savings",
+  "short_name": "DealBite",
+  "description": "Find nearby restaurants ranked strictly by highest real rupee savings for your exact order budget.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "categories": ["food", "shopping", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
